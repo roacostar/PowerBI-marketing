@@ -1,0 +1,18 @@
+# Archivos temporales de Power BI
+*.pbix.autosave
+*.pbit.autosave
+
+# Archivos de caché
+*.tmp
+*.log
+
+# Archivos de sistema Windows
+Thumbs.db
+Desktop.ini
+
+# Carpeta de entorno (si usas Python en el mismo repo)
+__pycache__/
+*.pyc
+
+# Archivos ocultos de sistema
+.DS_Store
